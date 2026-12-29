@@ -1,74 +1,84 @@
-# Welcome to your Lovable project
+# MediVault: A Smart Medicine Lifecycle Management System
 
-## Project info
+MediVault is a smart healthcare management platform that helps people track medicine expiry dates, follow prescribed schedules, and stay connected with pharmacies, hospitals, and diagnostic centers in one place.
 
-**URL**: https://lovable.dev/projects/REPLACE_WITH_PROJECT_ID
+Many people store medicines without tracking expiry dates, dosage timings, or stock levels, which leads to health risks and wastage. MediVault brings these pieces into a single digital ecosystem.
 
-## How can I edit this code?
+## Features
 
-There are several ways of editing your application.
+- **Expiry tracking:** Medicines are automatically classified as safe, expiring soon, or expired.
+- **QR-based entry:** Add medicines by scanning a QR code, which captures manufacturing and expiry details.
+- **Manual entry:** Add medicines by hand when a QR code isn't available.
+- **Daily reminders:** Notifications for medication intake and expiry warnings.
+- **Adherence score:** Doses marked as taken are used to calculate a patient adherence score.
+- **Low stock alerts and restock requests:** Users can request restocks when quantities run low.
+- **Pharmacy billing integration:** Pharmacies can update medicine records through billing.
+- **Blood test booking and digital reports:** Book diagnostic tests and access reports online.
+- **Role-based dashboards:** Separate views for patients, pharmacies, hospitals, and diagnostic centers.
 
+## Who It's For
 
-**Use Lovable**
+- **Patients:** track medicines, reminders, and adherence.
+- **Pharmacies:** manage inventory, restock requests, and billing.
+- **Hospitals:** maintain patient medication records.
+- **Diagnostic centers:** manage test bookings and share reports.
 
-Simply visit the [Lovable Project](https://lovable.dev/projects/REPLACE_WITH_PROJECT_ID) and start prompting.
+## How It Works
 
-Changes made via Lovable will be committed automatically to this repo.
+1. Users log in and are taken to a dashboard based on their role.
+2. Medicines are added manually or by scanning a QR code.
+3. The system stores the data and categorizes each medicine by expiry date.
+4. Reminders are scheduled, and dose confirmations feed the adherence score.
+5. Pharmacies, users, and diagnostic centers interact through the shared backend in real time.
 
-**Use your preferred IDE**
+## Tech Stack
 
-If you want to work locally using your own IDE, you can clone this repo and push changes. Pushed changes will also be reflected in Lovable.
+- **Frontend:** React, TypeScript, Vite, Tailwind CSS, shadcn/ui
+- **Backend:** Supabase
+- **Database:** PostgreSQL
 
-The only requirement is having Node.js & npm installed - [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating)
+## Getting Started
 
-Follow these steps:
+### Prerequisites
+
+- Node.js and npm ([install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating))
+
+### Installation
 
 ```sh
-# Step 1: Clone the repository using the project's Git URL.
-git clone <YOUR_GIT_URL>
+# 1. Clone the repository
+git clone https://github.com/Maazarfaat/medivault-health-hub.git
 
-# Step 2: Navigate to the project directory.
-cd <YOUR_PROJECT_NAME>
+# 2. Go to the project folder
+cd medivault-health-hub
 
-# Step 3: Install the necessary dependencies.
+# 3. Install dependencies
 npm i
 
-# Step 4: Start the development server with auto-reloading and an instant preview.
+# 4. Add your environment variables (Supabase URL and key), e.g. in a .env file
+#    VITE_SUPABASE_URL=your-supabase-url
+#    VITE_SUPABASE_ANON_KEY=your-anon-key
+
+# 5. Start the development server
 npm run dev
 ```
 
-**Edit a file directly in GitHub**
+## Limitations
 
-- Navigate to the desired file(s).
-- Click the "Edit" button (pencil icon) at the top right of the file view.
-- Make your changes and commit the changes.
+- Accuracy depends on the data users enter, including QR code data.
+- Real-time sync requires an internet connection, which may limit use in low-connectivity areas.
+- Not yet integrated with hospital management systems or electronic health records.
 
-**Use GitHub Codespaces**
+## Future Scope
 
-- Navigate to the main page of your repository.
-- Click on the "Code" button (green button) near the top right.
-- Select the "Codespaces" tab.
-- Click on "New codespace" to launch a new Codespace environment.
-- Edit files directly within the Codespace and commit and push your changes once you're done.
+- AI-based predictions, such as suggested medicine schedules and detection of irregular adherence
+- Multilingual support and offline functionality
+- Deeper integration with hospitals and insurance systems
+- Wearable device support for real-time health monitoring
+- Advanced analytics dashboards
 
-## What technologies are used for this project?
+## Team
 
-This project is built with:
-
-- Vite
-- TypeScript
-- React
-- shadcn-ui
-- Tailwind CSS
-
-## How can I deploy this project?
-
-Simply open [Lovable](https://lovable.dev/projects/REPLACE_WITH_PROJECT_ID) and click on Share -> Publish.
-
-## Can I connect a custom domain to my Lovable project?
-
-Yes, you can!
-
-To connect a domain, navigate to Project > Settings > Domains and click Connect Domain.
-
-Read more here: [Setting up a custom domain](https://docs.lovable.dev/features/custom-domain#custom-domain)
+- Mohammed Maaz Arfaat (24881A1245)
+- Mohammad Farhan Arshad (24881A1244)
+- S. Aniket (24881A1203)
